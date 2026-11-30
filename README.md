@@ -1,8 +1,8 @@
-# 🎯 Ref Extra Quests 1.9.0
+# 🎯 Ref Extra Quests 1.10.3
 
-**196 extra quests for Ref (the Arena trader) in SPT 4.1.x.** A long, level-gated quest line with unusual objectives, and texts in 16 languages.
+**196 extra quests for Ref (the Arena trader) in SPT 4.1.x, plus 2 Ref daily quests every day.** A long, level-gated quest line with unusual objectives, and texts in 16 languages.
 
-![version](https://img.shields.io/badge/version-1.9.0-blue) ![SPT](https://img.shields.io/badge/SPT-4.1.x-green) ![license](https://img.shields.io/badge/license-MIT-lightgrey)
+![version](https://img.shields.io/badge/version-1.10.3-blue) ![SPT](https://img.shields.io/badge/SPT-4.1.x-green) ![license](https://img.shields.io/badge/license-MIT-lightgrey)
 
 ![Ref quests](screenshots/quest.png)
 
@@ -25,6 +25,13 @@
 - **Original chain**: Scav, BEAR, USEC and PMC hunts, extractions.
 - Rewards: XP, roubles, dollars or euros, GP coins and Ref reputation, scaled to the quest level. The hardest quests give a **Lega Medal**, the others an **Arena crate**. The end of some chains also gives a **TerraGroup Labs access keycard**.
 - **Quest pictures** taken from the game: weapon pictures for deliveries, map pictures for the others.
+
+## 📅 Ref daily quests
+- **2 Ref daily quests every day**, so you keep earning GP once all the quests are done.
+- Random daily objectives (find and hand over items, extract, kills...), **no boss kills**.
+- About **9 to 25 GP** per quest depending on difficulty. Roubles are half of a normal daily.
+- They only appear once Ref is unlocked.
+- Daily quest texts come from the game, so they work in every language.
 
 ## 🌍 Languages
 English, Français, Русский, Deutsch, Español (ES + LATAM), 中文, 日本語, 한국어, Polski, Português, Čeština, Türkçe, Italiano, Magyar, Română, Slovenčina.
@@ -51,6 +58,10 @@ SPT_Runtime/user/mods/RefExtraQuests/
 Back up your profile first (`SPT/user/profiles/<your_id>.json`). Once a quest is accepted it is written in the profile, so do not remove the mod afterwards.
 
 ## 📝 Changelog
+### 1.10.3
+- New: 2 Ref daily quests every day (about 9 to 25 GP each, half roubles, no boss kills). They only appear once Ref is unlocked.
+- Balance: rewards of the 50 "Delivery" quests halved (XP, roubles, GP).
+
 ### 1.9.0
 - 34 new "Ref's Contracts" (196 quests in total) with new objectives: items found in raid, specific exits, dress code, boss guards, skills and loyalty, full contracts. Each chain goes from the easiest to the hardest quest.
 - The hardest quests give a Lega Medal, 50% more roubles and GP, and an Epic crate.
@@ -89,4 +100,4 @@ Back up your profile first (`SPT/user/profiles/<your_id>.json`). Once a quest is
 Found a bug or a translation mistake? Open an issue.
 
 ## 📄 License
-MIT - by PraED_TV
+MIT
