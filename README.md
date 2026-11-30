@@ -1,18 +1,22 @@
-# 🎯 Ref Extra Quests 1.10.3
+# 🎯 Ref Extra Quests 1.12.1
 
 **196 extra quests for Ref (the Arena trader) in SPT 4.1.x, plus 2 Ref daily quests every day.** A long, level-gated quest line with unusual objectives, and texts in 16 languages.
 
-![version](https://img.shields.io/badge/version-1.10.3-blue) ![SPT](https://img.shields.io/badge/SPT-4.1.x-green) ![license](https://img.shields.io/badge/license-MIT-lightgrey)
+![version](https://img.shields.io/badge/version-1.12.1-blue) ![SPT](https://img.shields.io/badge/SPT-4.1.x-green) ![license](https://img.shields.io/badge/license-MIT-lightgrey)
 
-![Ref quests](screenshots/quest.png)
+![Ref quests](https://raw.githubusercontent.com/PraED-lab/RefExtraQuests/main/screenshots/quest.png)
 
 ## ✨ What you get
 - **196 quests** for Ref. The first quest is available from level 10, with no Ref prerequisite.
 - **One quest line per map**: Customs, Woods, Shoreline, Reserve, Lighthouse, Streets of Tarkov, Ground Zero (from level 11), Factory, Labs and Labyrinth. The lines unlock after the first quest, so you pick the order.
 - **Unusual objectives**: weapon-type challenges (pistol only, SMG, shotgun, marksman rifle, bolt-action, machine gun, grenades), Rogues, Raiders, night Cultists, and **3-extractions-in-a-row streaks**.
-- **50 "Delivery" quests**: hand weapons over to Ref, from pistols to the AXMC (roubles + GP + crates, any attachments allowed).
+- **Every map has its own rules**: long-range duels on Lighthouse, night fights on Streets, shotgun brawls on Factory, PMC + Scav mixes, survival runs with extra kills.
+- **Weapon contracts**: get kills with a specific weapon (AKM, M4A1, Mosin, AK-74, SKS, MP5, SV-98, Saiga-12K), then hand one over to Ref.
+- **Supply runs**: bring Ref items found in raid (snacks, batteries and lamps, hunting supplies, cleaning products).
+- **Scouting runs**: reach a precise spot on the map, then extract (Sanitar's workshop on Labs, the prototype weapon lab in the Labyrinth, the Shestyorochka shop on Streets, the underground bunker on Reserve).
+- **50 "Delivery" quests**: hand weapons over to Ref, from pistols to the AXMC (roubles + GP, any attachments allowed).
 
-  ![Delivery quest](screenshots/delivery.png)
+  ![Delivery quest](https://raw.githubusercontent.com/PraED-lab/RefExtraQuests/main/screenshots/delivery.png)
 
 - **34 "Ref's Contracts"** with new kinds of objectives, in 6 chains from easiest to hardest:
   - 📦 **Collection**: items found in raid (bar, VIP buffet, infirmary, dogtags, electronics, Lab loot)
@@ -23,7 +27,7 @@
   - 🎯 **Full contracts**: kills + items + a specific exit in one quest
 - **"Legend of Ref"** has extra objectives: headshots, long range, night kills and any boss.
 - **Original chain**: Scav, BEAR, USEC and PMC hunts, extractions.
-- Rewards: XP, roubles, dollars or euros, GP coins and Ref reputation, scaled to the quest level. The hardest quests give a **Lega Medal**, the others an **Arena crate**. The end of some chains also gives a **TerraGroup Labs access keycard**.
+- Rewards: XP, roubles, dollars or euros, GP coins and Ref reputation, scaled to the quest level (up to 100 GP and 150,000 roubles per quest, more for "Legend of Ref"). The hardest quests give a **Lega Medal**, and **Arena crates** are kept for the end of each quest line and the hardest quests. The end of some chains also gives a **TerraGroup Labs access keycard**.
 - **Quest pictures** taken from the game: weapon pictures for deliveries, map pictures for the others.
 
 ## 📅 Ref daily quests
@@ -58,9 +62,21 @@ SPT_Runtime/user/mods/RefExtraQuests/
 Back up your profile first (`SPT/user/profiles/<your_id>.json`). Once a quest is accepted it is written in the profile, so do not remove the mod afterwards.
 
 ## 📝 Changelog
+### 1.12.1
+- 12 quests replaced (same IDs): 4 supply runs (items found in raid), 4 weapon contracts (SKS, MP5, SV-98, Saiga-12K) and 4 scouting runs (reach a precise spot, then extract).
+- Rewards lowered: GP about halved (21,645 → 10,020 in total, max 100 per quest) and roubles capped at 150,000 per quest (14.7M → 9.8M in total).
+- Repetitive quests reworked: each map now has its own rules (weapon types, long range, night, PMC + Scav mixes, extra kills on survival quests).
+- New weapon contracts: kills with an AKM, M4A1, Mosin or AK-74, then hand the weapon over to Ref.
+- Fewer mandatory headshots (head or chest, long range or pistol instead), only 4 headshot quests left.
+- Big kill counts lowered (e.g. 40 Scavs → 15 Scavs + 3 PMCs).
+- Arena crates now only on the end of each quest line and the hardest quests (155 crates removed).
+- Thanks to **BinkoBunko**, **Damion** and **seb** for the feedback!
+- Note: progress on a modified objective may restart from zero.
+
 ### 1.10.3
 - New: 2 Ref daily quests every day (about 9 to 25 GP each, half roubles, no boss kills). They only appear once Ref is unlocked.
 - Balance: rewards of the 50 "Delivery" quests halved (XP, roubles, GP).
+- Thanks to **BinkoBunko** for the feedback on the rewards!
 
 ### 1.9.0
 - 34 new "Ref's Contracts" (196 quests in total) with new objectives: items found in raid, specific exits, dress code, boss guards, skills and loyalty, full contracts. Each chain goes from the easiest to the hardest quest.
