@@ -26,6 +26,12 @@
 - **Reset button** to restart all of Ref's quests from zero.
 - **F12 menu in 16 languages**, following your game language.
 
+![Ref daily with an imposed kill distance](https://raw.githubusercontent.com/PraED-lab/RefExtraQuests/main/screenshots/ref-daily-distance.png)
+*A Ref daily built with "Distance chance" at 100 %: the kill distance is imposed.*
+
+![Extra objective on a quest](https://raw.githubusercontent.com/PraED-lab/RefExtraQuests/main/screenshots/extra-objectives.png)
+*"Extra objectives" at 1: the quest gets a "Survive and extract" line under its main objective.*
+
 ---
 
 ## ⚔️ The quest line
