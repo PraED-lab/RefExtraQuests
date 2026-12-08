@@ -28,8 +28,19 @@
 
 ## 📸 Screenshots
 
-| ⚙️ F12 settings | 🎯 Imposed kill distance | ➕ Extra objective |
-|:---:|:---:|:---:|
+**⚙️ F12 settings**
+
+![F12 settings](https://raw.githubusercontent.com/PraED-lab/RefExtraQuests/main/screenshots/f12-settings.png)
+
+**🎯 Imposed kill distance**
+
+![Imposed kill distance](https://raw.githubusercontent.com/PraED-lab/RefExtraQuests/main/screenshots/ref-daily-distance.png)
+
+**➕ Extra objective**
+
+![Extra objective](https://raw.githubusercontent.com/PraED-lab/RefExtraQuests/main/screenshots/extra-objectives.png)
+
+---:|:---:|:---:|
 | <img src="https://raw.githubusercontent.com/PraED-lab/RefExtraQuests/main/screenshots/f12-settings.png" width="260"> | <img src="https://raw.githubusercontent.com/PraED-lab/RefExtraQuests/main/screenshots/ref-daily-distance.png" width="260"> | <img src="https://raw.githubusercontent.com/PraED-lab/RefExtraQuests/main/screenshots/extra-objectives.png" width="260"> |
 
 ---
