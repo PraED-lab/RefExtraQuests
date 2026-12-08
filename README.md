@@ -32,6 +32,15 @@
 ![Extra objective on a quest](https://raw.githubusercontent.com/PraED-lab/RefExtraQuests/main/screenshots/extra-objectives.png)
 *"Extra objectives" at 1: the quest gets a "Survive and extract" line under its main objective.*
 
+![Ref daily set to PMC targets](https://raw.githubusercontent.com/PraED-lab/RefExtraQuests/main/screenshots/ref-daily-pmc.png)
+*"Kill targets" on PMCs: the Ref daily asks for PMC kills (game in French).*
+
+![Ref pickup daily](https://raw.githubusercontent.com/PraED-lab/RefExtraQuests/main/screenshots/ref-daily-pickup.png)
+*A Ref pickup daily: find items in raid and extract (game in French).*
+
+![F12 settings](https://raw.githubusercontent.com/PraED-lab/RefExtraQuests/main/screenshots/f12-settings.png)
+*The F12 settings menu.*
+
 ---
 
 ## ⚔️ The quest line
