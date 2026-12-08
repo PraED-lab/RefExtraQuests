@@ -1,4 +1,4 @@
-# 🎯 Ref Extra Quests 2.0.0
+# 🎯 Ref Extra Quests 2.0.1
 
 <p align="center"><b>🏟️ 196 extra quests for Ref, the Arena trader · 📅 Ref dailies & weeklies · 🎛️ everything adjustable live from F12</b></p>
 
@@ -11,7 +11,7 @@
 | 🎯 196 quests | 🗺️ 10 maps | 📅 Dailies & weeklies | 🎛️ 34 settings | 🌍 16 languages |
 |:---:|:---:|:---:|:---:|:---:|
 
-![version](https://img.shields.io/badge/version-2.0.0-blue) ![SPT](https://img.shields.io/badge/SPT-4.1.x-green) ![license](https://img.shields.io/badge/license-MIT-lightgrey)
+![version](https://img.shields.io/badge/version-2.0.1-blue) ![SPT](https://img.shields.io/badge/SPT-4.1.x-green) ![license](https://img.shields.io/badge/license-MIT-lightgrey)
 
 ---
 
@@ -206,6 +206,9 @@ This mod is standalone and made by one person. It is tested, but I am not respon
 ---
 
 ## 📝 Changelog
+### 2.0.1
+- Fix: the F12 plugin now uses the same GUID as the mod (Forge check). Your F12 settings may show their defaults once: set them again if needed.
+
 ### 2.0.0
 - New: F12 settings menu (34 settings in 6 sections), most of them applied live without restarting the game.
 - New: Ref weekly quests, with their own GP reward.
