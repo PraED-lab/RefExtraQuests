@@ -13,8 +13,6 @@
 
 ![version](https://img.shields.io/badge/version-2.0.0-blue) ![SPT](https://img.shields.io/badge/SPT-4.1.x-green) ![license](https://img.shields.io/badge/license-MIT-lightgrey)
 
-![Ref quests](https://raw.githubusercontent.com/PraED-lab/RefExtraQuests/main/screenshots/quest.png)
-
 ---
 
 ## 🆕 What's new in 2.0
@@ -28,6 +26,14 @@
 
 ---
 
+## 📸 Screenshots
+
+| ⚙️ F12 settings | 🎯 Imposed kill distance | ➕ Extra objective |
+|:---:|:---:|:---:|
+| <img src="https://raw.githubusercontent.com/PraED-lab/RefExtraQuests/main/screenshots/f12-settings.png" width="260"> | <img src="https://raw.githubusercontent.com/PraED-lab/RefExtraQuests/main/screenshots/ref-daily-distance.png" width="260"> | <img src="https://raw.githubusercontent.com/PraED-lab/RefExtraQuests/main/screenshots/extra-objectives.png" width="260"> |
+
+---
+
 ## ⚔️ The quest line
 - **196 quests** for Ref. The first one is available from level 10, with no Ref prerequisite.
 - **One quest line per map**: Customs, Woods, Shoreline, Reserve, Lighthouse, Streets of Tarkov, Ground Zero (from level 11), Factory, Labs and Labyrinth. The lines unlock after the first quest, so you pick the order.
@@ -37,8 +43,6 @@
 - **Supply runs**: bring Ref items found in raid (snacks, batteries and lamps, hunting supplies, cleaning products).
 - **Scouting runs**: reach a precise spot on the map, then extract (Sanitar's workshop on Labs, the prototype weapon lab in the Labyrinth, the Shestyorochka shop on Streets, the underground bunker on Reserve).
 - **50 "Delivery" quests**: hand weapons over to Ref, from pistols to the AXMC (roubles + GP, any attachments allowed).
-
-  ![Delivery quest](https://raw.githubusercontent.com/PraED-lab/RefExtraQuests/main/screenshots/delivery.png)
 
 - **34 "Ref's Contracts"** with new kinds of objectives, in 6 chains from easiest to hardest:
   - 📦 **Collection**: items found in raid (bar, VIP buffet, infirmary, dogtags, electronics, Lab loot)
@@ -65,9 +69,6 @@
 
 ## ⚙️ Settings (F12)
 Press **F12** in game and open **RefExtraQuests Settings** (shown in your game language, English names below). Every setting is saved on its own into `SPT_Runtime/user/mods/RefExtraQuests/config.json`.
-
-![F12 settings](https://raw.githubusercontent.com/PraED-lab/RefExtraQuests/main/screenshots/f12-settings.png)
-*The F12 settings menu.*
 
 - **"applied live"**: the change applies about a second after you let go of the slider. Your current Ref dailies and weeklies are replaced by new ones built with the new settings.
 - **"applied on the next game start"**: the change is saved now and used the next time you start the game.
@@ -111,9 +112,6 @@ These apply to the 196 quests and to the Ref dailies and weeklies.
 | 🚪 Extraction quests | 2 PMC kills | 3 Scav kills | 5 kills of any enemy | — |
 | 🔍 Exploration (reach a spot) | 3 Scav kills | Survive and extract | 2 PMC kills | 5 kills of any enemy |
 
-![Extra objective on a quest](https://raw.githubusercontent.com/PraED-lab/RefExtraQuests/main/screenshots/extra-objectives.png)
-*An extra objective: "Survive and extract" under the main objective.*
-
 - When the quest has a location, the extra objectives must be done there; otherwise on any location.
 - Extraction quests already ask you to extract, so they get 3 extras at most.
 - Quests that already mix kills and an extraction, and skill or loyalty quests, are left as they are.
@@ -150,9 +148,6 @@ The share of each quest type in Ref dailies and weeklies (0 to 5, 0 = never). Fo
 | Pickup amount multiplier | 1 | Multiplies the number of items to find |
 | Extra objectives (dailies) | 0 | Adds 0 to 4 objectives to Ref dailies (same list as below) |
 | Extra objectives (weeklies) | 0 | Adds 0 to 4 objectives to Ref weeklies (same list as below) |
-
-![Ref daily with an imposed kill distance](https://raw.githubusercontent.com/PraED-lab/RefExtraQuests/main/screenshots/ref-daily-distance.png)
-*"Distance chance" at 100 %: the kill distance is imposed.*
 
 > 💡 The "chance" settings are dice rolls: at 50 %, about half of the quests get the rule. **Set a chance to 100 to get the rule on every quest.** The distance limits only matter when a distance is imposed, so raise "Distance chance" too.
 
