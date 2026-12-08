@@ -15,7 +15,7 @@
 
 ---
 
-## 🆕 What's new in 2.0
+## 🆕 What's new in 2.1
 - **A full settings menu in F12**: 34 settings in 6 sections, from the number of Ref dailies to the kill distance in each quest.
 - **Live settings**: most changes apply in a second, with no game restart. Your Ref dailies and weeklies are rebuilt with the new settings and appear in the Tasks screen.
 - **Ref weekly quests**, with their own GP reward.
