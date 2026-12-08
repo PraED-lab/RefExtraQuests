@@ -132,9 +132,6 @@ The share of each quest type in Ref dailies and weeklies (0 to 5, 0 = never). Fo
 | Exploration weight | 1 | Extraction quests |
 | Pickup weight | 1 | Find items in raid |
 
-![Ref pickup daily](https://raw.githubusercontent.com/PraED-lab/RefExtraQuests/main/screenshots/ref-daily-pickup.png)
-*A Ref pickup daily (game in French).*
-
 ### 🔍 5. Ref daily and weekly details *(live)*
 **-1 means "keep SPT's own value".** Leave everything at -1 and nothing changes.
 
@@ -156,9 +153,6 @@ The share of each quest type in Ref dailies and weeklies (0 to 5, 0 = never). Fo
 
 ![Ref daily with an imposed kill distance](https://raw.githubusercontent.com/PraED-lab/RefExtraQuests/main/screenshots/ref-daily-distance.png)
 *"Distance chance" at 100 %: the kill distance is imposed.*
-
-![Ref daily set to PMC targets](https://raw.githubusercontent.com/PraED-lab/RefExtraQuests/main/screenshots/ref-daily-pmc.png)
-*"Kill targets" on PMCs: the Ref daily asks for PMC kills (game in French).*
 
 > 💡 The "chance" settings are dice rolls: at 50 %, about half of the quests get the rule. **Set a chance to 100 to get the rule on every quest.** The distance limits only matter when a distance is imposed, so raise "Distance chance" too.
 
