@@ -26,21 +26,6 @@
 - **Reset button** to restart all of Ref's quests from zero.
 - **F12 menu in 16 languages**, following your game language.
 
-![Ref daily with an imposed kill distance](https://raw.githubusercontent.com/PraED-lab/RefExtraQuests/main/screenshots/ref-daily-distance.png)
-*A Ref daily built with "Distance chance" at 100 %: the kill distance is imposed.*
-
-![Extra objective on a quest](https://raw.githubusercontent.com/PraED-lab/RefExtraQuests/main/screenshots/extra-objectives.png)
-*"Extra objectives" at 1: the quest gets a "Survive and extract" line under its main objective.*
-
-![Ref daily set to PMC targets](https://raw.githubusercontent.com/PraED-lab/RefExtraQuests/main/screenshots/ref-daily-pmc.png)
-*"Kill targets" on PMCs: the Ref daily asks for PMC kills (game in French).*
-
-![Ref pickup daily](https://raw.githubusercontent.com/PraED-lab/RefExtraQuests/main/screenshots/ref-daily-pickup.png)
-*A Ref pickup daily: find items in raid and extract (game in French).*
-
-![F12 settings](https://raw.githubusercontent.com/PraED-lab/RefExtraQuests/main/screenshots/f12-settings.png)
-*The F12 settings menu.*
-
 ---
 
 ## ⚔️ The quest line
@@ -80,6 +65,9 @@
 
 ## ⚙️ Settings (F12)
 Press **F12** in game and open **RefExtraQuests Settings** (shown in your game language, English names below). Every setting is saved on its own into `SPT_Runtime/user/mods/RefExtraQuests/config.json`.
+
+![F12 settings](https://raw.githubusercontent.com/PraED-lab/RefExtraQuests/main/screenshots/f12-settings.png)
+*The F12 settings menu.*
 
 - **"applied live"**: the change applies about a second after you let go of the slider. Your current Ref dailies and weeklies are replaced by new ones built with the new settings.
 - **"applied on the next game start"**: the change is saved now and used the next time you start the game.
@@ -123,6 +111,9 @@ These apply to the 196 quests and to the Ref dailies and weeklies.
 | 🚪 Extraction quests | 2 PMC kills | 3 Scav kills | 5 kills of any enemy | — |
 | 🔍 Exploration (reach a spot) | 3 Scav kills | Survive and extract | 2 PMC kills | 5 kills of any enemy |
 
+![Extra objective on a quest](https://raw.githubusercontent.com/PraED-lab/RefExtraQuests/main/screenshots/extra-objectives.png)
+*An extra objective: "Survive and extract" under the main objective.*
+
 - When the quest has a location, the extra objectives must be done there; otherwise on any location.
 - Extraction quests already ask you to extract, so they get 3 extras at most.
 - Quests that already mix kills and an extraction, and skill or loyalty quests, are left as they are.
@@ -140,6 +131,9 @@ The share of each quest type in Ref dailies and weeklies (0 to 5, 0 = never). Fo
 | Delivery weight | 1 | Hand items over to Ref |
 | Exploration weight | 1 | Extraction quests |
 | Pickup weight | 1 | Find items in raid |
+
+![Ref pickup daily](https://raw.githubusercontent.com/PraED-lab/RefExtraQuests/main/screenshots/ref-daily-pickup.png)
+*A Ref pickup daily (game in French).*
 
 ### 🔍 5. Ref daily and weekly details *(live)*
 **-1 means "keep SPT's own value".** Leave everything at -1 and nothing changes.
@@ -159,6 +153,12 @@ The share of each quest type in Ref dailies and weeklies (0 to 5, 0 = never). Fo
 | Pickup amount multiplier | 1 | Multiplies the number of items to find |
 | Extra objectives (dailies) | 0 | Adds 0 to 4 objectives to Ref dailies (same list as below) |
 | Extra objectives (weeklies) | 0 | Adds 0 to 4 objectives to Ref weeklies (same list as below) |
+
+![Ref daily with an imposed kill distance](https://raw.githubusercontent.com/PraED-lab/RefExtraQuests/main/screenshots/ref-daily-distance.png)
+*"Distance chance" at 100 %: the kill distance is imposed.*
+
+![Ref daily set to PMC targets](https://raw.githubusercontent.com/PraED-lab/RefExtraQuests/main/screenshots/ref-daily-pmc.png)
+*"Kill targets" on PMCs: the Ref daily asks for PMC kills (game in French).*
 
 > 💡 The "chance" settings are dice rolls: at 50 %, about half of the quests get the rule. **Set a chance to 100 to get the rule on every quest.** The distance limits only matter when a distance is imposed, so raise "Distance chance" too.
 
