@@ -110,7 +110,8 @@ Press **F12** in game and open **RefExtraQuests Settings**. The menu follows you
 | Free replacements | 0 | Ref dailies/weeklies you can replace for free |
 
 ### 💰 2. Rewards 🔄 next start
-Applies to the 196 quests and to Ref dailies and weeklies.
+- **196 quests**: all six settings, on the next game start.
+- **Ref dailies and weeklies**: the GP, roubles, XP and standing multipliers apply too, and those are **live** (dailies and weeklies are rebuilt right away).
 
 | Setting | Default | What it does |
 |---|---|---|
