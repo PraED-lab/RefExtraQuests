@@ -2,11 +2,9 @@
 
 <p align="center"><b>🏟️ 196 extra quests for Ref, the Arena trader · 📅 Ref dailies & weeklies · 🎛️ everything adjustable live from F12</b></p>
 
-> 😎 **Too easy?** Turn it up.<br>
-> 😅 **Too hard?** Turn it down.<br>
-> 🎲 **Not varied enough?** Change the mix.
->
-> **Your raids, your rules.** Open F12, move a slider, and your Ref quests change in a second, no restart needed. 🚀
+😎 **Too easy?** Turn it up. 😅 **Too hard?** Turn it down. 🎲 **Not varied enough?** Change the mix.
+
+**Your raids, your rules.** Open F12, move a slider, and your Ref quests change in a second, no restart needed. 🚀
 
 | 🎯 196 quests | 🗺️ 10 maps | 📅 Dailies & weeklies | 🎛️ 34 settings | 🌍 16 languages |
 |:---:|:---:|:---:|:---:|:---:|
