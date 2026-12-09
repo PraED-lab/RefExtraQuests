@@ -286,3 +286,4 @@ Found a bug or a translation mistake? Open an issue on GitHub.
 
 ## 📄 License
 MIT
+
