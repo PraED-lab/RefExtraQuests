@@ -226,6 +226,7 @@ This mod is standalone and made by one person. It is tested, but I am not respon
 - New: reward multipliers (GP, roubles, dollars/euros, XP, standing), Arena crates on/off, headshot objectives on/off, objective amount multiplier.
 - New: up to 4 extra objectives, with 3 separate sliders: the 196 quests, Ref dailies (live) and Ref weeklies (live) (survive and extract, Scav kills, PMC kills, any enemy kills), translated in 16 languages.
 - New: reset button for all Ref quests.
+- Fix: Ref pickup quests (find items in raid) now work, with their texts in every language.
 - New: the F12 menu is translated in all 16 languages and follows the game language.
 - Big thanks to **MyCaeL**: asking to limit Ref dailies is what inspired this whole update!
 
