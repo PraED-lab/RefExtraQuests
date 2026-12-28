@@ -1,5 +1,3 @@
-![RefExtraQuests + Arena Quest Rework 3.0.0](https://raw.githubusercontent.com/PraED-lab/RefExtraQuests/main/screenshots/banner.png)
-
 <h1 align="center">RefExtraQuests + Arena Quest Rework</h1>
 
 <p align="center"><b>Make Ref worth playing again.</b><br>
