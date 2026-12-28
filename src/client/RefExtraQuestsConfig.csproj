@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <!-- Build: dotnet build -c Release -p:GameDir="C:\path\to\SPT" (start the game once with BepInEx first) -->
   <PropertyGroup>
-    <TargetFramework>net6.0</TargetFramework>
+    <TargetFramework>net10.0</TargetFramework>
     <AssemblyName>RefExtraQuestsConfig</AssemblyName>
     <Version>3.0.0</Version>
     <LangVersion>12.0</LangVersion>

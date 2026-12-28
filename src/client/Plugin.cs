@@ -649,7 +649,7 @@ public class Plugin : BasePlugin
 		}
 		if (tarSprite == null)
 		{
-			Texture2D texture2D = new Texture2D(2, 2, TextureFormat.RGBA32, m: false);
+			Texture2D texture2D = new Texture2D(2, 2, TextureFormat.RGBA32, false);
 			if (!ImageConversion.LoadImage(texture2D, new Il2CppStructArray<byte>(tarPng)))
 			{
 				throw new Exception("picture not read");
