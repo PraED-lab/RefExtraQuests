@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Build: dotnet build -c Release -p:GameDir="C:\path\to\SPT" (start the game once with BepInEx first) -->
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <AssemblyName>RefExtraQuestsConfig</AssemblyName>
+    <Version>3.0.0</Version>
+    <LangVersion>12.0</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <GameDir Condition="'$(GameDir)' == ''">../..</GameDir>
+    <Core Condition="'$(Core)' == ''">$(GameDir)/BepInEx/core</Core>
+    <Interop Condition="'$(Interop)' == ''">$(GameDir)/BepInEx/interop</Interop>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="tarcoin.png" LogicalName="tarcoin.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="BepInEx.Core" HintPath="$(Core)/BepInEx.Core.dll" Private="false" />
+    <Reference Include="BepInEx.Unity.IL2CPP" HintPath="$(Core)/BepInEx.Unity.IL2CPP.dll" Private="false" />
+    <Reference Include="0Harmony" HintPath="$(Core)/0Harmony.dll" Private="false" />
+    <Reference Include="Il2CppInterop.Runtime" HintPath="$(Core)/Il2CppInterop.Runtime.dll" Private="false" />
+    <Reference Include="Il2Cppmscorlib" HintPath="$(Interop)/Il2Cppmscorlib.dll" Private="false" />
+    <Reference Include="Assembly-CSharp" HintPath="$(Interop)/Assembly-CSharp.dll" Private="false" />
+    <Reference Include="Diz.Binding" HintPath="$(Interop)/Diz.Binding.dll" Private="false" />
+    <Reference Include="Sirenix.Serialization" HintPath="$(Interop)/Sirenix.Serialization.dll" Private="false" />
+    <Reference Include="UnityEngine.CoreModule" HintPath="$(Interop)/UnityEngine.CoreModule.dll" Private="false" />
+    <Reference Include="UnityEngine.UI" HintPath="$(Interop)/UnityEngine.UI.dll" Private="false" />
+    <Reference Include="UnityEngine.ImageConversionModule" HintPath="$(Interop)/UnityEngine.ImageConversionModule.dll" Private="false" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,553 @@
+{
+ "697878057aa1273126030fb0": [],
+ "69788d4e963f08d9140bce19": [
+  {
+   "completeInSeconds": 0,
+   "conditionType": "CounterCreator",
+   "counter": {
+    "conditions": [
+     {
+      "bodyPart": [],
+      "compareMethod": ">=",
+      "conditionType": "Kills",
+      "daytime": {
+       "from": 0,
+       "to": 0
+      },
+      "distance": {
+       "compareMethod": ">=",
+       "value": 0
+      },
+      "dynamicLocale": false,
+      "enemyEquipmentExclusive": [],
+      "enemyEquipmentInclusive": [],
+      "enemyHealthEffects": [],
+      "id": "a79c549d3a9466a477fcff03",
+      "resetOnSessionEnd": false,
+      "savageRole": [],
+      "target": "AnyPmc",
+      "value": 1,
+      "weapon": [],
+      "weaponCaliber": [],
+      "weaponModsExclusive": [],
+      "weaponModsInclusive": []
+     },
+     {
+      "conditionType": "Location",
+      "dynamicLocale": false,
+      "id": "a34c67a4e3187d77896f161e",
+      "target": [
+       "factory4_day",
+       "factory4_night"
+      ]
+     }
+    ],
+    "id": "a5817dc088ca5e36c80aac2f"
+   },
+   "doNotResetIfCounterCompleted": false,
+   "dynamicLocale": false,
+   "globalQuestCounterId": "",
+   "id": "ae96f893d3872454676e3ff5",
+   "index": 0,
+   "isNecessary": false,
+   "isResetOnConditionFailed": false,
+   "oneSessionOnly": false,
+   "parentId": "",
+   "type": "Elimination",
+   "value": 5,
+   "visibilityConditions": []
+  }
+ ],
+ "6978907718bd6d7cbd0e8b8e": [
+  {
+   "completeInSeconds": 0,
+   "conditionType": "CounterCreator",
+   "counter": {
+    "conditions": [
+     {
+      "bodyPart": [],
+      "compareMethod": ">=",
+      "conditionType": "Kills",
+      "daytime": {
+       "from": 0,
+       "to": 0
+      },
+      "distance": {
+       "compareMethod": ">=",
+       "value": 0
+      },
+      "dynamicLocale": false,
+      "enemyEquipmentExclusive": [],
+      "enemyEquipmentInclusive": [],
+      "enemyHealthEffects": [],
+      "id": "aad33e46e4acd52e35c13b76",
+      "resetOnSessionEnd": false,
+      "savageRole": [],
+      "target": "Any",
+      "value": 1,
+      "weapon": [],
+      "weaponCaliber": [],
+      "weaponModsExclusive": [],
+      "weaponModsInclusive": []
+     }
+    ],
+    "id": "a004580b236e295b7b4ef2b0"
+   },
+   "doNotResetIfCounterCompleted": false,
+   "dynamicLocale": false,
+   "globalQuestCounterId": "",
+   "id": "aae75cb8d1a32ee7b70dc7ba",
+   "index": 0,
+   "isNecessary": false,
+   "isResetOnConditionFailed": false,
+   "oneSessionOnly": false,
+   "parentId": "",
+   "type": "Elimination",
+   "value": 20,
+   "visibilityConditions": []
+  }
+ ],
+ "68341eb25619c8e2a9031501": [
+  {
+   "completeInSeconds": 0,
+   "conditionType": "CounterCreator",
+   "counter": {
+    "conditions": [
+     {
+      "bodyPart": [],
+      "compareMethod": ">=",
+      "conditionType": "Kills",
+      "daytime": {
+       "from": 0,
+       "to": 0
+      },
+      "distance": {
+       "compareMethod": ">=",
+       "value": 0
+      },
+      "dynamicLocale": false,
+      "enemyEquipmentExclusive": [],
+      "enemyEquipmentInclusive": [],
+      "enemyHealthEffects": [],
+      "id": "a54d0fc75bf1bafdf40baca6",
+      "resetOnSessionEnd": false,
+      "savageRole": [],
+      "target": "AnyPmc",
+      "value": 1,
+      "weapon": [],
+      "weaponCaliber": [],
+      "weaponModsExclusive": [],
+      "weaponModsInclusive": []
+     }
+    ],
+    "id": "af629f1804a5c1f0c6dd1d02"
+   },
+   "doNotResetIfCounterCompleted": false,
+   "dynamicLocale": false,
+   "globalQuestCounterId": "",
+   "id": "aae0beab91565cb976cdd878",
+   "index": 0,
+   "isNecessary": false,
+   "isResetOnConditionFailed": false,
+   "oneSessionOnly": true,
+   "parentId": "",
+   "type": "Elimination",
+   "value": 3,
+   "visibilityConditions": []
+  }
+ ],
+ "68341f6fe2e7ef70a3060a0a": [
+  {
+   "completeInSeconds": 0,
+   "conditionType": "CounterCreator",
+   "counter": {
+    "conditions": [
+     {
+      "bodyPart": [],
+      "compareMethod": ">=",
+      "conditionType": "Kills",
+      "daytime": {
+       "from": 0,
+       "to": 0
+      },
+      "distance": {
+       "compareMethod": ">=",
+       "value": 0
+      },
+      "dynamicLocale": false,
+      "enemyEquipmentExclusive": [],
+      "enemyEquipmentInclusive": [],
+      "enemyHealthEffects": [],
+      "id": "ae0be5b9d5b1610def663f5e",
+      "resetOnSessionEnd": false,
+      "savageRole": [],
+      "target": "AnyPmc",
+      "value": 1,
+      "weapon": [],
+      "weaponCaliber": [],
+      "weaponModsExclusive": [],
+      "weaponModsInclusive": []
+     },
+     {
+      "conditionType": "Location",
+      "dynamicLocale": false,
+      "id": "a3eaeb72f94352ca8b72b361",
+      "target": [
+       "Interchange"
+      ]
+     }
+    ],
+    "id": "a041316ea2060bb049d55cbb"
+   },
+   "doNotResetIfCounterCompleted": false,
+   "dynamicLocale": false,
+   "globalQuestCounterId": "",
+   "id": "a976c4a85c72c72e5a4f4b95",
+   "index": 0,
+   "isNecessary": false,
+   "isResetOnConditionFailed": false,
+   "oneSessionOnly": false,
+   "parentId": "",
+   "type": "Elimination",
+   "value": 5,
+   "visibilityConditions": []
+  }
+ ],
+ "6834202a186efa3c5b07f9a2": [
+  {
+   "completeInSeconds": 0,
+   "conditionType": "CounterCreator",
+   "counter": {
+    "conditions": [
+     {
+      "bodyPart": [],
+      "compareMethod": ">=",
+      "conditionType": "Kills",
+      "daytime": {
+       "from": 0,
+       "to": 0
+      },
+      "distance": {
+       "compareMethod": ">=",
+       "value": 0
+      },
+      "dynamicLocale": false,
+      "enemyEquipmentExclusive": [],
+      "enemyEquipmentInclusive": [],
+      "enemyHealthEffects": [],
+      "id": "a36cf615539247869db8775a",
+      "resetOnSessionEnd": false,
+      "savageRole": [],
+      "target": "AnyPmc",
+      "value": 1,
+      "weapon": [],
+      "weaponCaliber": [],
+      "weaponModsExclusive": [],
+      "weaponModsInclusive": []
+     }
+    ],
+    "id": "a1e9dfa458844e838b91d506"
+   },
+   "doNotResetIfCounterCompleted": false,
+   "dynamicLocale": false,
+   "globalQuestCounterId": "",
+   "id": "aa758466747347673dec52fd",
+   "index": 0,
+   "isNecessary": false,
+   "isResetOnConditionFailed": false,
+   "oneSessionOnly": false,
+   "parentId": "",
+   "type": "Elimination",
+   "value": 10,
+   "visibilityConditions": []
+  }
+ ],
+ "683421515619c8e2a9031511": [
+  {
+   "id": "683421515619c8e2a9031514",
+   "index": 0,
+   "dynamicLocale": false,
+   "globalQuestCounterId": "",
+   "visibilityConditions": [],
+   "parentId": "",
+   "target": [
+    "5449016a4bdc2d6f028b456f"
+   ],
+   "value": 1000000,
+   "onlyFoundInRaid": false,
+   "dogtagLevel": 0,
+   "maxDurability": 100,
+   "minDurability": 0,
+   "isEncoded": false,
+   "conditionType": "HandoverItem",
+   "includeEquipment": true
+  },
+  {
+   "completeInSeconds": 0,
+   "conditionType": "CounterCreator",
+   "counter": {
+    "conditions": [
+     {
+      "conditionType": "ExitStatus",
+      "dynamicLocale": false,
+      "id": "a1b2bba959a79ede12758411",
+      "status": [
+       "Survived"
+      ]
+     }
+    ],
+    "id": "a7c2e1e14ddab36dad3460b8"
+   },
+   "doNotResetIfCounterCompleted": false,
+   "dynamicLocale": false,
+   "globalQuestCounterId": "",
+   "id": "ae38450f1b5a7c7a4afc7282",
+   "index": 1,
+   "isNecessary": false,
+   "isResetOnConditionFailed": false,
+   "oneSessionOnly": false,
+   "parentId": "",
+   "type": "Completion",
+   "value": 5,
+   "visibilityConditions": []
+  }
+ ],
+ "68342265a8d674b5740b31f0": [
+  {
+   "completeInSeconds": 0,
+   "conditionType": "CounterCreator",
+   "counter": {
+    "conditions": [
+     {
+      "bodyPart": [],
+      "compareMethod": ">=",
+      "conditionType": "Kills",
+      "daytime": {
+       "from": 0,
+       "to": 0
+      },
+      "distance": {
+       "compareMethod": ">=",
+       "value": 0
+      },
+      "dynamicLocale": false,
+      "enemyEquipmentExclusive": [],
+      "enemyEquipmentInclusive": [],
+      "enemyHealthEffects": [],
+      "id": "a8f02120a43f5f202e4ec5ff",
+      "resetOnSessionEnd": false,
+      "savageRole": [
+       "bossBully",
+       "bossKilla",
+       "bossKojaniy",
+       "bossGluhar",
+       "bossSanitar",
+       "bossTagilla",
+       "bossKnight",
+       "bossBoar",
+       "bossKolontay",
+       "bossZryachiy",
+       "bossPartisan",
+       "bossBoarSniper"
+      ],
+      "target": "Savage",
+      "value": 1,
+      "weapon": [],
+      "weaponCaliber": [],
+      "weaponModsExclusive": [],
+      "weaponModsInclusive": []
+     }
+    ],
+    "id": "afc049e9b45314a1637c0bf8"
+   },
+   "doNotResetIfCounterCompleted": false,
+   "dynamicLocale": false,
+   "globalQuestCounterId": "",
+   "id": "aa8d9e4a336e8c39bc1d05aa",
+   "index": 0,
+   "isNecessary": false,
+   "isResetOnConditionFailed": false,
+   "oneSessionOnly": false,
+   "parentId": "",
+   "type": "Elimination",
+   "value": 1,
+   "visibilityConditions": []
+  }
+ ],
+ "697895277d31587eab080266": [
+  {
+   "completeInSeconds": 0,
+   "conditionType": "CounterCreator",
+   "counter": {
+    "conditions": [
+     {
+      "bodyPart": [],
+      "compareMethod": ">=",
+      "conditionType": "Kills",
+      "daytime": {
+       "from": 0,
+       "to": 0
+      },
+      "distance": {
+       "compareMethod": ">=",
+       "value": 0
+      },
+      "dynamicLocale": false,
+      "enemyEquipmentExclusive": [],
+      "enemyEquipmentInclusive": [],
+      "enemyHealthEffects": [],
+      "id": "a85a9c95655d2b504ace86d3",
+      "resetOnSessionEnd": false,
+      "savageRole": [],
+      "target": "AnyPmc",
+      "value": 1,
+      "weapon": [],
+      "weaponCaliber": [],
+      "weaponModsExclusive": [],
+      "weaponModsInclusive": []
+     }
+    ],
+    "id": "a50317a1c5ba36a818dc2f22"
+   },
+   "doNotResetIfCounterCompleted": false,
+   "dynamicLocale": false,
+   "globalQuestCounterId": "",
+   "id": "a65bd52337cc7349b05ae8a3",
+   "index": 0,
+   "isNecessary": false,
+   "isResetOnConditionFailed": false,
+   "oneSessionOnly": true,
+   "parentId": "",
+   "type": "Elimination",
+   "value": 4,
+   "visibilityConditions": []
+  },
+  {
+   "completeInSeconds": 0,
+   "conditionType": "CounterCreator",
+   "counter": {
+    "conditions": [
+     {
+      "conditionType": "ExitStatus",
+      "dynamicLocale": false,
+      "id": "a1462659d4e77a8d8155dd3f",
+      "status": [
+       "Survived"
+      ]
+     }
+    ],
+    "id": "a649906b3c6e4447ccd7f470"
+   },
+   "doNotResetIfCounterCompleted": false,
+   "dynamicLocale": false,
+   "globalQuestCounterId": "",
+   "id": "ad9ba96215f74456707d8066",
+   "index": 1,
+   "isNecessary": false,
+   "isResetOnConditionFailed": false,
+   "oneSessionOnly": false,
+   "parentId": "",
+   "type": "Completion",
+   "value": 1,
+   "visibilityConditions": []
+  }
+ ],
+ "69789660b2187365e70bb94a": [
+  {
+   "completeInSeconds": 0,
+   "conditionType": "CounterCreator",
+   "counter": {
+    "conditions": [
+     {
+      "bodyPart": [],
+      "compareMethod": ">=",
+      "conditionType": "Kills",
+      "daytime": {
+       "from": 0,
+       "to": 0
+      },
+      "distance": {
+       "compareMethod": ">=",
+       "value": 0
+      },
+      "dynamicLocale": false,
+      "enemyEquipmentExclusive": [],
+      "enemyEquipmentInclusive": [],
+      "enemyHealthEffects": [],
+      "id": "a20966215128e817420daf2e",
+      "resetOnSessionEnd": false,
+      "savageRole": [],
+      "target": "AnyPmc",
+      "value": 1,
+      "weapon": [],
+      "weaponCaliber": [],
+      "weaponModsExclusive": [],
+      "weaponModsInclusive": []
+     }
+    ],
+    "id": "a6e6d7883113305276f39fb9"
+   },
+   "doNotResetIfCounterCompleted": false,
+   "dynamicLocale": false,
+   "globalQuestCounterId": "",
+   "id": "abe70f5016a711140b961582",
+   "index": 0,
+   "isNecessary": false,
+   "isResetOnConditionFailed": false,
+   "oneSessionOnly": false,
+   "parentId": "",
+   "type": "Elimination",
+   "value": 30,
+   "visibilityConditions": []
+  }
+ ],
+ "68342446a8d674b5740b31fc": [
+  {
+   "completeInSeconds": 0,
+   "conditionType": "CounterCreator",
+   "counter": {
+    "conditions": [
+     {
+      "bodyPart": [],
+      "compareMethod": ">=",
+      "conditionType": "Kills",
+      "daytime": {
+       "from": 0,
+       "to": 0
+      },
+      "distance": {
+       "compareMethod": ">=",
+       "value": 0
+      },
+      "dynamicLocale": false,
+      "enemyEquipmentExclusive": [],
+      "enemyEquipmentInclusive": [],
+      "enemyHealthEffects": [],
+      "id": "a3af2530c3fb17ff096e26e5",
+      "resetOnSessionEnd": false,
+      "savageRole": [],
+      "target": "Any",
+      "value": 1,
+      "weapon": [],
+      "weaponCaliber": [],
+      "weaponModsExclusive": [],
+      "weaponModsInclusive": []
+     }
+    ],
+    "id": "ac5059d5651b1c69fcd76b3e"
+   },
+   "doNotResetIfCounterCompleted": false,
+   "dynamicLocale": false,
+   "globalQuestCounterId": "",
+   "id": "af5ec853e9750563dfe087c4",
+   "index": 0,
+   "isNecessary": false,
+   "isResetOnConditionFailed": false,
+   "oneSessionOnly": false,
+   "parentId": "",
+   "type": "Elimination",
+   "value": 50,
+   "visibilityConditions": []
+  }
+ ]
+}

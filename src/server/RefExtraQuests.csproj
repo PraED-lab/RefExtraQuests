@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Build: dotnet build -c Release -p:SptDir="C:\path\to\SPT\SPT_Runtime" -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>RefExtraQuests</AssemblyName>
+    <Version>3.0.0</Version>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>annotations</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <SptDir Condition="'$(SptDir)' == ''">../../SPT_Runtime</SptDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="SPTarkov.Server.Core" HintPath="$(SptDir)/SPTarkov.Server.Core.dll" Private="false" />
+    <Reference Include="SPTarkov.DI" HintPath="$(SptDir)/SPTarkov.DI.dll" Private="false" />
+    <Reference Include="SPTarkov.Common" HintPath="$(SptDir)/SPTarkov.Common.dll" Private="false" />
+    <Reference Include="SemanticVersioning" HintPath="$(SptDir)/SemanticVersioning.dll" Private="false" />
+    <Reference Include="0Harmony" HintPath="$(SptDir)/0Harmony.dll" Private="false" />
+  </ItemGroup>
+</Project>
