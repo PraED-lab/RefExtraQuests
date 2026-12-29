@@ -1,3 +1,18 @@
+<p align="center">
+<a href="#compatibility"><kbd>&nbsp;✅ Versions&nbsp;</kbd></a>
+<a href="#installation"><kbd>&nbsp;📥 Installation&nbsp;</kbd></a>
+<a href="#whats-new-in-30"><kbd>&nbsp;🆕 What's new&nbsp;</kbd></a>
+<a href="#arena-quest-rework"><kbd>&nbsp;🔁 Arena rework&nbsp;</kbd></a>
+<a href="#ref-dailies-and-weeklies"><kbd>&nbsp;📅 Dailies &amp; weeklies&nbsp;</kbd></a>
+<a href="#tarcoins"><kbd>&nbsp;🪙 TarCoins&nbsp;</kbd></a>
+<a href="#the-196-quests"><kbd>&nbsp;📜 196 quests&nbsp;</kbd></a>
+<a href="#settings"><kbd>&nbsp;🎚️ Settings&nbsp;</kbd></a>
+<a href="#setting-combos"><kbd>&nbsp;🧩 Combos&nbsp;</kbd></a>
+<a href="#faq"><kbd>&nbsp;❓ FAQ&nbsp;</kbd></a>
+<a href="#changelog"><kbd>&nbsp;🕓 Changelog&nbsp;</kbd></a>
+<a href="#feedback"><kbd>&nbsp;🐛 Report a bug&nbsp;</kbd></a>
+</p>
+
 <h1 align="center">RefExtraQuests + Arena Quest Rework</h1>
 
 <p align="center"><b>Make Ref worth playing again.</b><br>
@@ -6,20 +21,21 @@ Every setting changes live from F12.</p>
 
 ![version 3.0.0](https://img.shields.io/badge/version-3.0.0-d9a441?style=for-the-badge) ![SPT 5.0.x](https://img.shields.io/badge/SPT-5.0.x-2ea44f?style=for-the-badge) ![16 languages](https://img.shields.io/badge/languages-16-3b82f6?style=for-the-badge) ![MIT license](https://img.shields.io/badge/license-MIT-6b7280?style=for-the-badge)
 
-<p align="center">
-<a href="#whats-new-in-30">What's new</a> ·
-<a href="#installation">Installation</a> ·
-<a href="#arena-quest-rework">Arena rework</a> ·
-<a href="#ref-dailies-and-weeklies">Dailies & weeklies</a> ·
-<a href="#tarcoins">TarCoins</a> ·
-<a href="#the-196-quests">196 quests</a> ·
-<a href="#settings">Settings</a> ·
-<a href="#faq">FAQ</a> ·
-<a href="#changelog">Changelog</a>
-</p>
+## Compatibility
 
 > [!IMPORTANT]
-> **3.0.0 is for SPT 5.0.x only.** Still on SPT 4.1? Stay on version 2.0.1.
+> **Works on every SPT 5.0.x version, 5.0.1 included.**
+
+| Your SPT version | Does it work? | Which version of the mod |
+|---|:---:|---|
+| **SPT 5.0.0** | ✅ Yes, tested | 3.0.0 |
+| **SPT 5.0.1** | ✅ Yes, tested | 3.0.0 |
+| **Other SPT 5.0.x** | ✅ Yes, made for it | 3.0.0 |
+| **SPT 4.1** | ❌ Not with 3.0.0 | Stay on 2.0.1 |
+
+- Fika: not tested.
+- Mods that change Ref's 11 Arena quests, or his dailies and weeklies, may conflict with this one.
+- Tested on a **fresh profile** (developer edition, level 69).
 
 ---
 
@@ -31,10 +47,6 @@ Every setting changes live from F12.</p>
 | 🔁 **Ref's 11 Arena quests** | Impossible, SPT has no Arena | **Playable in raid**, same rewards, new texts in 16 languages |
 | 🪙 **TarCoins** | None | **Earned from Ref**, with 3 sliders and a gold coin icon |
 | ⚡ **Settings of the 196 quests** | Applied at the next game start | **Live**, no restart |
-| 🎚️ **Daily and weekly quest types** | Same sliders for both | **Separate sliders** |
-| 📅 **Changing a daily setting** | Also replaced your weeklies | **Only replaces your dailies**, and the other way round |
-| 💰 **Reward multipliers** | Also changed dailies and weeklies | **Only the 196 quests** |
-| 🔍 **"Find and extract" tasks** | Removed by SPT 5.0 at each server start | **Kept** |
 | 🎛️ **F12 menu** | 34 settings | **41 settings** |
 
 ---
@@ -144,7 +156,7 @@ The first quest opens at **level 10**. After that, each map has its own quest li
 
 | | |
 |---|---|
-| 🗺️ **10 maps** | Customs, Woods, Shoreline, Reserve, Lighthouse, Streets, Ground Zero, Factory, Labs and Labyrinth, each with its own rules |
+| 🗺️ **11 maps** | Customs, Woods, Interchange, Shoreline, Reserve, Lighthouse, Streets, Ground Zero, Factory, Labs and Labyrinth, each with its own rules |
 | 🔫 **Combat** | Weapon challenges, long range, night fights, Rogues, Raiders, Cultists, boss guards, extraction streaks |
 | 📦 **50 deliveries** | Hand weapons over to Ref, from pistols to the AXMC |
 | 📜 **34 Ref's Contracts** | 6 chains: collection, exits, dress code, boss guards, skills, full contracts |
@@ -155,7 +167,7 @@ The first quest opens at **level 10**. After that, each map has its own quest li
 <br>
 
 - **196 quests** for Ref. The first one is available from **level 10**, with no Ref prerequisite.
-- **One quest line per map**: Customs, Woods, Shoreline, Reserve, Lighthouse, Streets of Tarkov, Ground Zero (from level 11), Factory, Labs and Labyrinth. The lines unlock after the first quest, so you pick the order.
+- **One quest line per map**: Customs, Woods, Interchange, Shoreline, Reserve, Lighthouse, Streets of Tarkov, Ground Zero (from level 11), Factory, Labs and Labyrinth. The lines unlock after the first quest, so you pick the order.
 - **Every map has its own rules**: long-range duels on Lighthouse, night fights on Streets, shotgun brawls on Factory, PMC + Scav mixes, survival runs with extra kills.
 - **Unusual objectives**: weapon-type challenges (pistol only, SMG, shotgun, marksman rifle, bolt-action, machine gun, grenades), Rogues, Raiders, night Cultists, and **3-extractions-in-a-row streaks**.
 - **Weapon contracts**: get kills with a specific weapon (AKM, M4A1, Mosin, AK-74, SKS, MP5, SV-98, Saiga-12K), then hand one over to Ref.
@@ -328,19 +340,41 @@ No weapon, body part or distance rule. Each level adds one more line under the q
 
 Your settings are saved in `SPT_Runtime/user/mods/RefExtraQuests/config.json`.
 
-### Ready-made setups
+---
 
-| Style | What to set |
-|---|---|
-| 🧘 **Chill** | Dailies per day 1, Kill amount multiplier 0.5, Deliveries found in raid Off |
-| 🎯 **Sniper** | Elimination weight 5 (others 0), Distance chance 100, Minimum distance 100 |
-| 🔫 **PvP hunter** | Kill targets PMCs, Kill amount multiplier 1.5, Extra objectives (dailies) 2 |
-| 💀 **Hardcore** | Kill amount multiplier 2, Weapon type chance 100, Map zone chance 100, Extra objectives 4 everywhere, GP multiplier 0.5 |
-| 💰 **Grinder** | Dailies per day 5, Weeklies per week 3, Free replacements 3 |
+## Setting combos
+
+Mix the F12 settings to get the Ref you want. Copy one of these, or start from it and change what you like.
+
+| Combo | What to set in F12 | What you get |
+|---|---|---|
+| 🧘 **Chill** | Dailies per day **1** · Kill amount multiplier **0.5** · Deliveries found in raid **Off** | Short, easy tasks |
+| 🎯 **Sniper** | Elimination weight **5**, other weights **0** · Distance chance **100** · Minimum distance **100** | Only long-range kill tasks |
+| 🔫 **PvP hunter** | Elimination weight **5**, other weights **0** · Kill targets **PMCs** · Kill amount multiplier **1.5** | Only PMC hunts |
+| 🧟 **Scav cleaner** | Elimination weight **5**, other weights **0** · Kill targets **Scavs** · Kill amount multiplier **2** | Big Scav hunts |
+| 📦 **Delivery man** | Delivery weight **5**, other weights **0** · Deliveries found in raid **Off** | Only items to hand over, bought or found |
+| 🔍 **Looter** | Pickup weight **5**, other weights **0** · Pickup amount multiplier **1.5** | Only items to find in raid |
+| 🚪 **Escape artist** | Exploration weight **5**, other weights **0** · Specific extract chance **100** | Only extractions, through an imposed exit |
+| 💰 **Grinder** | Dailies per day **5** · Weeklies per week **3** · Free replacements **3** | Always something to do |
+| 🪙 **TarCoins** | TarCoins per daily **200** · TarCoins per weekly **1000** · TarCoins per quest **50** | More coins for the shop |
+| 💀 **Hardcore** | Kill amount multiplier **2** · Weapon type chance **100** · Map zone chance **100** · the 3 Extra objectives sliders **4** · GP multiplier **0.5** | Hard tasks, less GP |
+| 📜 **196 quests only** | Dailies per day **0** · Weeklies per week **0** | No daily, no weekly |
+
+- The weights exist twice: once for **dailies**, once for **weeklies**. Set both to change both.
+- You can combine them: *Sniper* + *PvP hunter* gives PMC kills at long range.
+- To go back, set the default values listed in [Settings](#settings).
 
 ---
 
 ## FAQ
+
+<details>
+<summary><b>Does it work on SPT 5.0.1?</b></summary>
+<br>
+
+Yes. Version 3.0.0 works on every SPT 5.0.x version, see [Compatibility](#compatibility).
+
+</details>
 
 <details>
 <summary><b>My dailies were replaced when I moved a slider?</b></summary>
@@ -439,11 +473,7 @@ The mod and the **F12 menu** follow your game language automatically, with Engli
 
 > Translations are machine-style and may contain mistakes. Spotted one? Open an issue, corrections are welcome.
 
-### Compatibility
-- **SPT 5.0.x**, tested on 5.0.0 and 5.0.1. For SPT 4.1.x, use version 2.0.1.
-- Fika: not tested.
-- Mods that change Ref's 11 Arena quests, or his dailies and weeklies, may conflict with this one.
-- Tested on a **fresh profile** (developer edition, level 69).
+### Warning
 
 > [!WARNING]
 > This mod is standalone and made by one person. It is tested, but I am not responsible for crashes, conflicts with other mods or lost progress. Always keep a backup of your profile.
@@ -453,71 +483,38 @@ The mod and the **F12 menu** follow your game language automatically, with Engli
 ## Changelog
 
 ### 3.0.0
-- **Now for SPT 5.0.x** (server mod and F12 plugin). SPT 4.1 is no longer supported.
-- New: **Arena Quest Rework**. Ref's 11 base quests that needed Arena now have raid objectives, with the same rewards and the same order. Introductions and completion messages rewritten in 16 languages, and the titles and objectives left in English by the game are translated.
-- New: **TarCoins** on Ref dailies (50) and weeklies (200), with a slider for each.
-- New: **TarCoins per quest** slider for the 196 quests (0 by default).
-- New: gold coin icon for TarCoins rewards, instead of the blurry white logo.
-- New: the rewards and objectives of the 196 quests change **live**, no restart. Accepted quests keep their objectives until the next game start.
-- New: separate quest type weights for dailies and weeklies (8 sliders instead of 4).
-- Change: a daily setting only replaces the dailies, a weekly setting only replaces the weeklies.
-- Change: the reward multipliers (section 2) only touch the 196 quests, no longer the dailies and weeklies.
-- Fix: Ref pickup tasks (find items in raid) are no longer removed when an SPT 5.0 server restarts.
-- F12 menu: 41 settings, all translated in 16 languages.
+- **SPT 5.0.x**: server mod and F12 plugin. SPT 4.1 is no longer supported.
+- **Arena Quest Rework**: Ref's 11 Arena quests are now playable in raid, in 16 languages.
+- **TarCoins** on Ref dailies and weeklies, and on the 196 quests if you want.
+- **Live settings**: the 41 F12 settings apply without a restart. Quests you already accepted keep their objectives until the next game start.
 
 <details>
 <summary><b>Older versions</b></summary>
 <br>
 
-### 2.0.1
-- Fix: the F12 plugin now uses the same ID as the mod (Forge check). Your F12 settings may show their defaults once: set them again if needed.
-
-### 2.0.0
-- New: F12 settings menu (34 settings in 6 sections), most of them applied live without restarting the game.
-- New: Ref weekly quests, with their own GP reward.
-- New: quest details for Ref dailies and weeklies: kill targets, kill amount, weapon types, kill distance, map zones, found-in-raid deliveries, item amounts, imposed extracts.
-- New: quest type weights, minimum player level, free replacements.
-- New: reward multipliers (GP, roubles, dollars/euros, XP, standing), Arena crates on/off, headshot objectives on/off, objective amount multiplier.
-- New: up to 4 extra objectives with 3 separate sliders (196 quests, Ref dailies live, Ref weeklies live), translated in 16 languages.
-- New: reset button for all Ref quests.
-- New: the F12 menu is translated in all 16 languages and follows the game language.
-- Fix: Ref pickup quests (find items in raid) now work, with their texts in every language.
+### 2.0
+- **F12 settings menu**, translated in 16 languages.
+- **Ref weeklies**, on top of the dailies.
+- **Your own dailies and weeklies**: targets, distances, weapons, quest types, item amounts.
+- **Up to 4 extra objectives** per quest.
 - Big thanks to **MyCaeL**: asking to limit Ref dailies is what inspired this whole update!
 
-### 1.12.1
-- 12 quests replaced (same IDs): 4 supply runs, 4 weapon contracts (SKS, MP5, SV-98, Saiga-12K) and 4 scouting runs.
-- Rewards lowered: GP about halved (21,645 → 10,020 in total, max 100 per quest), roubles capped at 150,000 per quest (14.7M → 9.8M in total).
-- Repetitive quests reworked: each map has its own rules (weapon types, long range, night, PMC + Scav mixes, extra kills on survival quests).
-- New weapon contracts: kills with an AKM, M4A1, Mosin or AK-74, then hand the weapon over to Ref.
-- Fewer mandatory headshots, only 4 headshot quests left.
-- Big kill counts lowered (e.g. 40 Scavs → 15 Scavs + 3 PMCs).
-- Arena crates only on the end of each quest line and the hardest quests (155 crates removed).
+### 1.12
+- **Quests reworked**: each map has its own rules, fewer mandatory headshots, lower kill counts.
+- **Rewards rebalanced**: about half the GP, fewer roubles, Arena crates only on the hardest quests and at the end of quest lines.
 - Thanks to **BinkoBunko**, **Damion** and **seb** for the feedback!
-- Note: progress on a modified objective may restart from zero.
 
-### 1.10.3
-- New: 2 Ref daily quests every day (about 9 to 25 GP each, half roubles, no boss kills), once Ref is unlocked.
-- Balance: rewards of the 50 "Delivery" quests halved.
+### 1.10
+- **Ref dailies**: 2 new quests every day.
 - Thanks to **BinkoBunko** for the feedback on the rewards!
 
-### 1.9.0
-- 34 new "Ref's Contracts" (196 quests in total): items found in raid, specific exits, dress code, boss guards, skills and loyalty, full contracts.
-- The hardest quests give a Lega Medal, 50% more roubles and GP, and an Epic crate.
+### 1.7 to 1.9
+- **34 Ref's Contracts** and **50 deliveries**, 196 quests in total.
+- Weapon challenges, Rogues, Raiders, Cultists and extraction streaks.
 
-### 1.8.0
-- 27 new "Delivery" quests (50 in total) in 3 chains: sidearms & SMGs, assault rifles, precision & heavy weapons.
-- Crates, GP, roubles and a Labs keycard at the end of each new chain. Quest pictures from the game.
-
-### 1.7.x
-- 15 new quests: weapon challenges, Rogues / Raiders / Cultists, 3-extractions-in-a-row streaks.
-- Ground Zero chain from level 11, "Legend of Ref" extra objectives, 23 "Delivery" quests.
-- Lega Medal on the hardest quests, Arena crates on the others. New texts translated into the 15 other languages.
-
-### 1.6.x and older
-- 1.6: chains for Ground Zero, Factory, Labs and Labyrinth.
-- 1.5.2 / 1.5.3: GP halved; map-name fix so all map quests progress correctly.
-- 1.5.0: texts in 15 more languages.
-- 1.4.0: 44 new quests, first quest from level 10, original rouble rewards halved.
+### 1.4 to 1.6
+- **A quest line for every map**, from Customs to the Labyrinth.
+- **16 languages**.
 
 </details>
 
