@@ -13,6 +13,9 @@
 <a href="#feedback"><kbd>&nbsp;🐛 Report a bug&nbsp;</kbd></a>
 </p>
 
+<h1 align="center">✅ WORKS ON SPT 5.0.1 ✅</h1>
+<h1 align="center">✅ WORKS ON ALL SPT 5.0.x ✅</h1>
+
 <h1 align="center">RefExtraQuests + Arena Quest Rework</h1>
 
 <p align="center"><b>Make Ref worth playing again.</b><br>
@@ -20,6 +23,22 @@
 Every setting changes live from F12.</p>
 
 ![version 3.0.0](https://img.shields.io/badge/version-3.0.0-d9a441?style=for-the-badge) ![SPT 5.0.x](https://img.shields.io/badge/SPT-5.0.x-2ea44f?style=for-the-badge) ![16 languages](https://img.shields.io/badge/languages-16-3b82f6?style=for-the-badge) ![MIT license](https://img.shields.io/badge/license-MIT-6b7280?style=for-the-badge)
+
+## Make Ref worth playing again
+
+In SPT, Ref is the trader you forget: his quests need Arena, and SPT has no Arena. **This mod gives him a real quest line, playable from start to finish in raid.**
+
+- 📜 **196 extra quests**, from level 10: one quest line per map on 11 maps, weapon challenges, 50 weapon deliveries and 34 Ref's Contracts.
+- 🔁 **His 11 Arena quests reworked**: you now do them in raid, with the same rewards.
+- 📅 **Ref dailies and weeklies**: 2 new tasks every day and 1 every week, so he keeps paying you once his quests are done.
+- 🪙 **TarCoins**: the currency of the SPT 5.0 shop, earned by working for Ref.
+- 🎁 **Rewards**: XP, money, GP coins and Ref reputation, plus Lega Medals, Arena crates and Labs keycards on the hardest quests.
+- 🎚️ **41 settings in F12**, applied live: number of tasks, rewards, targets, distances, quest types, extra objectives.
+- 🌍 **16 languages**, picked from your game language.
+
+![A Ref daily with its objectives and rewards](https://raw.githubusercontent.com/PraED-lab/RefExtraQuests/main/screenshots/ref-daily.png)
+
+---
 
 ## Compatibility
 
